@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="980" viewBox="0 0 1720 980" lang="ru" role="img" aria-labelledby="name">
+  <title id="name">Reminder. Напоминания, редактор, сигнал и виджет для Android</title>
+  <style>
+    text {font-family:Roboto,Arial,sans-serif;fill:#182822;font-weight:500;font-size:16px}
+    .big {font-size:30px;font-weight:700;letter-spacing:-1px}
+    .time {font-size:64px;font-weight:600;letter-spacing:-3px}
+    .heavy {font-size:18px;font-weight:600}
+    .small {font-size:14px;fill:#586760}
+    .tag {font-size:13px;font-weight:600;letter-spacing:1.5px}
+    .label {font-size:14px;font-weight:600;letter-spacing:2px;fill:#45544d}
+    .light {fill:#fff}
+  </style>
+  <defs>
+    <g id="scene">
+      <g transform="translate(145 86)">
+        <circle r="53" fill="#ff804c"/>
+        <g stroke="#182822" stroke-width="3" stroke-linecap="round">
+          <path d="M0 -63v-16M-32 -54l-7 -13M-54 -32l-13 -7M32 -54l7 -13M54 -32l13 -7"/>
+        </g>
+      </g>
+      <path d="M0 180Q70 177 130 106T245 71V200H0Z" fill="#81b875"/>
+      <path d="M0 186C80 179 110 75 250 107V200H0Z" fill="#28624a"/>
+      <path d="M0 200C70 129 135 183 250 113V200Z" fill="#182822"/>
+      <path d="M164 151l3 -9l3 9l9 3l-9 3l-3 9l-3 -9l-9 -3Z" fill="#fff"/>
+    </g>
+    <g id="brand">
+      <circle cx="18" cy="15" r="13" fill="#ff804c"/>
+      <path d="M0 17Q9 11 18 17T36 17V22Q27 28 18 22T0 22ZM0 25Q9 19 18 25T36 25V30Q27 36 18 30T0 30Z" fill="#182822"/>
+      <text x="46" y="27" class="big">reminder</text>
+    </g>
+    <g id="add">
+      <rect width="342" height="60" rx="30" fill="#182822"/>
+      <path d="M55 30h18M64 21v18" stroke="white" stroke-width="2.3" stroke-linecap="round"/>
+      <text x="88" y="37" class="heavy light">Новое напоминание</text>
+    </g>
+    <g id="row">
+      <rect width="342" height="80" rx="22" fill="white"/>
+      <circle cx="29" cy="40" r="12" stroke="#85958a" stroke-width="2" fill="none"/>
+      <g fill="#586760"><circle cx="309" cy="40" r="2"/><circle cx="316" cy="40" r="2"/><circle cx="323" cy="40" r="2"/></g>
+    </g>
+    <clipPath id="hero"><rect width="342" height="244" rx="30"/></clipPath>
+    <clipPath id="circle"><circle cx="195" cy="221" r="125"/></clipPath>
+    <g id="phone">
+      <rect width="390" height="820" rx="42" fill="#F7F6F0"/>
+      <rect width="116" height="5" x="137" y="803" rx="2.5" fill="#182822"/>
+    </g>
+  </defs>
+  <rect width="1720" height="980" fill="#E5E8DF"/>
+  <g transform="translate(44 96)">
+    <text class="label" y="-30">01   /   ПЛАНЫ</text>
+    <use href="#phone"/>
+    <use href="#brand" x="24" y="53"/>
+    <circle cx="342" cy="69" r="24" fill="white"/>
+    <path d="M334 76h16l-2 -5v-6a6 6 0 0 0-12 0v6ZM340 79h4" stroke="#182822" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <g transform="translate(24 116)" clip-path="url(#hero)">
+      <rect width="342" height="244" fill="#DBF578"/>
+      <use href="#scene" transform="translate(142 68) scale(.9)"/>
+      <text x="23" y="36" class="tag">СЕГОДНЯ</text>
+      <text x="290" y="36" class="heavy">•••</text>
+      <text x="21" y="107" class="time">11:30</text>
+      <text x="24" y="141" class="heavy">Забрать заказ</text>
+      <rect x="22" y="174" width="120" height="48" rx="24" fill="#182822"/>
+      <text x="42" y="204" class="light">✓  Готово</text>
+    </g>
+    <text x="24" y="412" class="heavy">Дальше · 3</text>
+    <text x="278" y="412" class="small">Готово · 2</text>
+    <use href="#row" x="24" y="432"/><use href="#row" x="24" y="522"/><use href="#row" x="24" y="612"/>
+    <text x="83" y="466" class="heavy">Полить цветы</text><text x="83" y="490" class="small">Сегодня, 17:00</text>
+    <text x="83" y="556" class="heavy">Вечерняя прогулка</text><text x="83" y="580" class="small">Сегодня, 20:30   ·   Каждый день</text>
+    <text x="83" y="646" class="heavy">Позвонить маме</text><text x="83" y="670" class="small">Завтра, 10:00</text>
+    <use href="#add" x="24" y="724"/>
+  </g>
+  <g transform="translate(458 96)">
+    <text class="label" y="-30">02   /   РЕДАКТОР</text>
+    <use href="#phone"/>
+    <circle cx="48" cy="69" r="24" fill="white"/>
+    <path d="M40 61l16 16M40 77l16 -16" stroke="#182822" stroke-width="2" stroke-linecap="round"/>
+    <text x="24" y="144" class="big">Новое напоминание</text>
+    <text x="24" y="199" class="small">О чём напомнить?</text>
+    <rect x="24" y="215" width="342" height="70" rx="22" fill="white"/>
+    <text x="44" y="257" class="heavy">Забрать заказ</text>
+    <text x="24" y="333" class="small">Когда</text>
+    <rect x="24" y="348" width="342" height="98" rx="26" fill="#DBF578"/>
+    <text x="44" y="409" style="font-size:42px;font-weight:600;letter-spacing:-2px">11:30</text>
+    <path d="M186 372v50" stroke="#a9c45a"/>
+    <text x="212" y="393" class="heavy">Сегодня</text><text x="212" y="416" class="small">19 декабря</text>
+    <rect x="24" y="460" width="104" height="48" rx="24" fill="white"/>
+    <rect x="138" y="460" width="104" height="48" rx="24" fill="white"/>
+    <rect x="252" y="460" width="114" height="48" rx="24" fill="white"/>
+    <text x="42" y="490">+10 мин</text><text x="157" y="490">+30 мин</text><text x="279" y="490">+1 час</text>
+    <text x="24" y="560" class="small">Повтор</text>
+    <rect x="24" y="576" width="342" height="64" rx="22" fill="white"/>
+    <text x="44" y="614" class="heavy">Один раз</text><path d="M322 604l7 7l7 -7" fill="none" stroke="#182822" stroke-width="2"/>
+    <rect x="24" y="724" width="342" height="60" rx="30" fill="#182822"/>
+    <text x="195" y="762" text-anchor="middle" class="heavy light">Сохранить</text>
+  </g>
+  <g transform="translate(872 96)">
+    <text class="label" y="-30">03   /   СИГНАЛ</text>
+    <rect width="390" height="820" rx="42" fill="#182822"/>
+    <rect width="116" height="5" x="137" y="803" rx="2.5" fill="white"/>
+    <circle cx="195" cy="221" r="134" fill="none" stroke="#476052"/>
+    <circle cx="195" cy="221" r="144" fill="none" stroke="#32443a"/>
+    <g clip-path="url(#circle)">
+      <circle cx="195" cy="221" r="125" fill="#DBF578"/>
+      <use href="#scene" transform="translate(12 116) scale(1.25)"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="195" y="419" class="tag" style="fill:#DBF578">НАПОМИНАНИЕ</text>
+      <text x="195" y="497" class="time light">11:30</text>
+      <text x="195" y="550" class="big light">Забрать заказ</text>
+      <rect x="24" y="646" rx="32" width="342" height="64" fill="#DBF578"/>
+      <text x="195" y="685" class="heavy">✓  Готово</text>
+      <rect x="24" y="722" rx="32" width="342" height="64" fill="#30463D"/>
+      <text x="195" y="761" class="heavy light">Отложить на 10 минут</text>
+    </g>
+  </g>
+  <g transform="translate(1286 96)">
+    <text class="label" y="-30">04   /   ВИДЖЕТ</text>
+    <rect width="390" height="220" rx="32" fill="#DBF578"/>
+    <text x="24" y="42" class="tag">БЛИЖАЙШЕЕ</text>
+    <circle cx="340" cy="48" r="24" fill="#182822"/>
+    <path d="M331 48h18M340 39v18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="98" style="font-size:48px;font-weight:600;letter-spacing:-2px">11:30</text>
+    <text x="24" y="130" class="heavy">Забрать заказ</text>
+    <rect x="24" y="150" width="164" height="48" rx="24" fill="#182822"/>
+    <rect x="198" y="150" width="168" height="48" rx="24" fill="#f3fbd9"/>
+    <text x="106" y="180" text-anchor="middle" class="light">✓  Готово</text>
+    <text x="282" y="180" text-anchor="middle">+10 мин</text>
+    <use href="#brand" x="12" y="772"/>
+  </g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="980" viewBox="0 0 1720 980" lang="ru" role="img" aria-labelledby="name">
+  <title id="name">Reminder · 01 Sage. Главный экран, редактор, сигнал и виджет.</title>
+  <style>
+    text { font-family:"Helvetica Neue",Arial,sans-serif; font-size:17px; font-weight:400; fill:#1B372E; font-variant-numeric:tabular-nums }
+    .board { fill:#494c50; font-size:14px; font-weight:600; letter-spacing:1.6px }
+    .small { font-size:14px; fill:#556F65 }
+    .caption { font-size:12px; font-weight:600; letter-spacing:1.5px; fill:#556F65 }
+    .status { font-size:14px; font-weight:600 }
+    .muted { fill:#556F65 }
+    .center { text-anchor:middle }
+    .end { text-anchor:end }
+    .strong { font-weight:600 }
+    .inverse { fill:#F6F8F3 }
+    .line { fill:none; stroke:#D8E3DB; stroke-width:1 }
+    .drawing { fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+    .tile { fill:#D2E5D9 }
+    .button{font-weight:600;letter-spacing:-.3px}.title{font-size:29px;font-weight:600;letter-spacing:-1px}
+    .time{font-size:68px;font-weight:600;letter-spacing:-3px}.caption{fill:#396A59}.task{font-size:18px;font-weight:600;letter-spacing:-.3px}
+  </style>
+  <defs>
+    <g id="bars">
+      <path d="M296 26l12 -12v12z M313 17q8 -6 16 0l-8 9Z" />
+      <rect x="334" y="15" width="20" height="10" rx="3" stroke="currentColor" fill="none" stroke-width="1.2"/>
+      <rect x="335.7" y="16.7" width="15" height="6.6" rx="1.4"/>
+      <path d="M355.5 18q3 2 0 4Z"/>
+    </g>
+    <g id="phone">
+      <rect width="390" height="820" rx="42" fill="#F6F8F3"/>
+      <use href="#bars"/>
+      <rect x="135" y="805" width="120" height="4" rx="2"/>
+    </g>
+    <g id="more"><circle cx="-7" r="1.9"/><circle r="1.9"/><circle cx="7" r="1.9"/></g>
+    <path class="drawing" id="plus" d="M-9 0H9M0 -9V9"/>
+    <path class="drawing" id="x" d="M-7 -7L7 7M-7 7L7 -7"/>
+    <path class="drawing" id="check" d="M-8 0L-3 5L8 -6"/>
+    <path class="drawing" id="down" d="M-5 -2L0 3L5 -2"/>
+    <path class="drawing" id="next" d="M-3 -5L2 0L-3 5"/>
+    <path class="drawing" id="back" d="M9 0H-9L-2 -7M-9 0L-2 7"/>
+    <path class="drawing" id="bell" d="M-8 6L-6 2V-2a6 6 0 0 1 12 0V2L8 6ZM-2 9a2.5 2.5 0 0 0 4 0M0 -8V-10"/>
+    <g id="clock" class="drawing"><circle r="9"/><path d="M0 -5V0L4 2"/></g>
+    <g id="cal" class="drawing"><rect x="-9" y="-7" width="18" height="16" rx="3"/><path d="M-4 -9V-5M4 -9V-5M-9 -2H9M-4 3H-2"/></g>
+    <path class="drawing" id="repeat" d="M-8 -1v-1a4 4 0 0 1 4 -4H7L4 -9M7 -6L4 -3M8 1v1a4 4 0 0 1 -4 4H-7L-4 9M-7 6L-4 3"/>
+    <g id="alarm" class="drawing"><circle cy="1" r="8"/><path d="M0 -3V1L3 3M-10 -6L-6 -10M10 -6L6 -10M-5 8L-7 10M5 8L7 10"/></g>
+    <g id="hills">
+      <circle cx="142" cy="69" r="44" fill="#FFF2CD"/>
+      <path d="M75 132Q137 105 165 82T236 37V185H75Z" fill="#A2C5B0"/>
+      <path d="M22 179C95 148 105 64 236 114V185H22Z" fill="#7DA58B"/>
+      <path d="M-5 185C66 157 137 160 193 111Q216 88 236 91V185Z" fill="#4E826E"/>
+      <path d="M76 185Q124 143 179 143T236 129V185Z" fill="#2F5D50"/>
+      <path d="M78 52q5 0 8 4q2 -6 8 -7m-32 19q4 -1 7 3q2 -4 6 -5" fill="none" stroke="#396A59" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g id="symbol">
+      <circle cx="16" cy="16" r="16" fill="#D2E5D9"/>
+      <path d="M1 21Q11 7 26 6Q24 24 6 28Z" fill="#7DA58B"/>
+      <path d="M4 26Q14 15 32 15A16 16 0 0 1 4 26Z" fill="#396A59"/>
+    </g>
+    <clipPath id="hero"><rect x="22" y="112" width="346" height="245" rx="30" fill="#fff"/></clipPath>
+    <clipPath id="arch"><rect x="84" y="91" width="222" height="247" rx="111" fill="#fff"/></clipPath>
+    <clipPath id="widget"><rect x="0" y="0" width="390" height="230" rx="30" fill="#fff"/></clipPath>
+  </defs>
+  <rect width="1720" height="980" fill="#E0E7E1"/>
+  <g color="#1B372E" fill="#1B372E">
+  <g transform="translate(44 96)">
+    <text class="board" x="6" y="-28">ГЛАВНЫЙ ЭКРАН</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">09:41</text>
+    <use href="#symbol" transform="translate(23 55) scale(1)" color="#1B372E" fill="#1B372E"/>
+    <text x="65" y="80" class="title" style="">reminder</text>
+    <circle cx="344" cy="72" r="23" fill="#fff"/>
+    <use href="#bell" transform="translate(344 72) scale(1.1)" color="#396A59" fill="#396A59"/>
+    <g clip-path="url(#hero)"><rect x="22" y="112" width="346" height="245" rx="30" fill="#D2E5D9"/><use href="#hills" transform="translate(134 172) scale(1)" color="#1B372E" fill="#1B372E"/></g>
+    <use href="#clock" transform="translate(53 146) scale(0.9)" color="#396A59" fill="#396A59"/>
+    <text x="72" y="151" class="caption" style="">СЕГОДНЯ</text>
+    <use href="#more" transform="translate(335 146) scale(1)" color="#396A59" fill="#396A59"/>
+    <text x="41" y="224" class="time" style="">11:30</text>
+    <text x="45" y="259" class="task" style="font-size:21px">Забрать заказ</text>
+    <rect x="44" y="286" width="128" height="48" rx="24" fill="#396A59"/><text x="122" y="316" class="center button" style="fill:#fff">Готово</text><use href="#check" transform="translate(76 310) scale(1)" color="#fff" fill="#fff"/>
+    <text x="25" y="406" class="task" style="font-size:21px">Дальше · 3</text>
+    <text x="360" y="405" class="small end strong" style="">Готово · 2</text>
+    <rect x="22" y="428" width="346" height="80" rx="22" fill="#fff"/><circle cx="51" cy="468" r="11" fill="none" stroke="#86a696" stroke-width="2"/><text x="78" y="462" class="task" style="">Полить цветы</text><text x="78" y="485" class="small" style="">Сегодня, 17:00</text><use href="#more" transform="translate(339 468) scale(1)" color="#556F65" fill="#556F65"/>
+    <rect x="22" y="518" width="346" height="80" rx="22" fill="#fff"/><circle cx="51" cy="558" r="11" fill="none" stroke="#86a696" stroke-width="2"/><text x="78" y="552" class="task" style="">Вечерняя прогулка</text><text x="78" y="575" class="small" style="">Сегодня, 20:30 · Каждый день</text><use href="#more" transform="translate(339 558) scale(1)" color="#556F65" fill="#556F65"/>
+    <rect x="22" y="608" width="346" height="80" rx="22" fill="#fff"/><circle cx="51" cy="648" r="11" fill="none" stroke="#86a696" stroke-width="2"/><text x="78" y="642" class="task" style="">Позвонить маме</text><text x="78" y="665" class="small" style="">Завтра, 10:00</text><use href="#more" transform="translate(339 648) scale(1)" color="#556F65" fill="#556F65"/>
+    <rect x="22" y="722" width="346" height="60" rx="30" fill="#396A59"/><text x="209" y="758" class="center button" style="fill:#fff">Новое напоминание</text><use href="#plus" transform="translate(104 752) scale(1)" color="#fff" fill="#fff"/>
+  </g>
+  <g transform="translate(458 96)">
+    <text class="board" x="6" y="-28">РЕДАКТОР</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">09:41</text>
+    <circle cx="45" cy="72" r="23" fill="#fff"/>
+    <use href="#x" transform="translate(45 72) scale(1)" color="#1B372E" fill="#1B372E"/>
+    <text x="22" y="147" class="title" style="">Новое напоминание</text>
+    <text x="25" y="202" class="small strong" style="">О чём напомнить?</text>
+    <rect x="22" y="218" width="346" height="68" rx="20" fill="#fff"/>
+    <text x="44" y="259" class="task" style="">Забрать заказ</text>
+    <text x="25" y="342" class="small strong" style="">Когда</text>
+    <rect x="22" y="357" width="346" height="102" rx="24" fill="#D2E5D9"/>
+    <text x="44" y="424" class="time" style="font-size:47px;letter-spacing:-1.6px">11:30</text>
+    <path d="M186 383V433" stroke="#a3bfad"/>
+    <text x="209" y="404" class="task" style="">Сегодня</text>
+    <text x="209" y="428" class="small" style="">19 декабря</text>
+    <rect x="22" y="472" width="108" height="46" rx="22" fill="#fff"/><text x="76" y="501" class="center" style="font-size:15px;font-weight:500;fill:#396A59">+10 мин</text>
+    <rect x="141" y="472" width="108" height="46" rx="22" fill="#fff"/><text x="195" y="501" class="center" style="font-size:15px;font-weight:500;fill:#396A59">+30 мин</text>
+    <rect x="260" y="472" width="108" height="46" rx="22" fill="#fff"/><text x="314" y="501" class="center" style="font-size:15px;font-weight:500;fill:#396A59">+1 час</text>
+    <text x="25" y="573" class="small strong" style="">Повтор</text>
+    <rect x="22" y="589" width="346" height="66" rx="21" fill="#fff"/>
+    <use href="#repeat" transform="translate(53 622) scale(1)" color="#396A59" fill="#396A59"/>
+    <text x="82" y="628" class="task" style="">Один раз</text>
+    <use href="#down" transform="translate(337 622) scale(1)" color="#396A59" fill="#396A59"/>
+    <rect x="22" y="722" width="346" height="60" rx="30" fill="#396A59"/><text x="195" y="758" class="center button" style="fill:#fff">Сохранить</text>
+  </g>
+  <g transform="translate(872 96)">
+    <text class="board" x="6" y="-28">СИГНАЛ</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">11:30</text>
+    <g clip-path="url(#arch)"><rect x="84" y="91" width="222" height="247" rx="111" fill="#D2E5D9"/><use href="#hills" transform="translate(20 114) scale(1.23)" color="#1B372E" fill="#1B372E"/></g>
+    <text x="195" y="401" class="center caption" style="">НАПОМИНАНИЕ</text>
+    <text x="193" y="493" class="center time" style="font-size:84px;letter-spacing:-4px">11:30</text>
+    <text x="195" y="549" class="center title" style="font-size:34px">Забрать заказ</text>
+    <rect x="22" y="645" width="346" height="63" rx="32" fill="#396A59"/><text x="209" y="682.5" class="center button" style="fill:#fff">Готово</text><use href="#check" transform="translate(161 676.5) scale(1)" color="#fff" fill="#fff"/>
+    <rect x="22" y="721" width="346" height="60" rx="30" fill="#D2E5D9"/><text x="209" y="757" class="center button" style="fill:#1B372E">Отложить на 10 минут</text><use href="#clock" transform="translate(96 751) scale(1)" color="#1B372E" fill="#1B372E"/>
+  </g>
+  <g transform="translate(1286 96)">
+    <text class="board" x="6" y="-28">ВИДЖЕТ   /   4 × 2</text>
+
+    <g clip-path="url(#widget)"><rect x="0" y="0" width="390" height="230" rx="30" fill="#D2E5D9"/><use href="#hills" transform="translate(159 45) scale(1)" color="#1B372E" fill="#1B372E"/></g>
+    <text x="24" y="38" class="caption" style="">БЛИЖАЙШЕЕ</text>
+    <circle cx="345" cy="41" r="23" fill="#396A59"/>
+    <use href="#plus" transform="translate(345 41) scale(1)" color="#fff" fill="#fff"/>
+    <text x="22" y="103" class="time" style="font-size:52px;letter-spacing:-2px">11:30</text>
+    <text x="25" y="139" class="task" style="font-size:20px">Забрать заказ</text>
+    <rect x="22" y="162" width="165" height="48" rx="24" fill="#396A59"/><text x="118.5" y="192" class="center button" style="fill:#fff">Готово</text><use href="#check" transform="translate(70.5 186) scale(1)" color="#fff" fill="#fff"/>
+    <rect x="198" y="162" width="170" height="48" rx="24" fill="#fff"/><text x="297" y="192" class="center button" style="fill:#1B372E">+10 мин</text><use href="#clock" transform="translate(244 186) scale(1)" color="#1B372E" fill="#1B372E"/>
+    <path d="M5 659H385" stroke="#396A59" opacity=".28"/><text x="5" y="700" class="caption" style="fill:#396A59">01  /  REMINDER</text><text x="1" y="800" class="" style="fill:#396A59;font-size:88px;font-weight:600;letter-spacing:-4px;">Sage</text>
+  </g>
+  </g>
+</svg>

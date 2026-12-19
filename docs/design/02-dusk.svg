@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="980" viewBox="0 0 1720 980" lang="ru" role="img" aria-labelledby="name">
+  <title id="name">Reminder · 02 Dusk. Главный экран, редактор, сигнал и виджет.</title>
+  <style>
+    text { font-family:"Helvetica Neue",Arial,sans-serif; font-size:17px; font-weight:400; fill:#F4F5FF; font-variant-numeric:tabular-nums }
+    .board { fill:#c7c9cd; font-size:14px; font-weight:600; letter-spacing:1.6px }
+    .small { font-size:14px; fill:#B2BAD6 }
+    .caption { font-size:12px; font-weight:600; letter-spacing:1.5px; fill:#B2BAD6 }
+    .status { font-size:14px; font-weight:600 }
+    .muted { fill:#B2BAD6 }
+    .center { text-anchor:middle }
+    .end { text-anchor:end }
+    .strong { font-weight:600 }
+    .inverse { fill:#1E243D }
+    .line { fill:none; stroke:#444C6B; stroke-width:1 }
+    .drawing { fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+    .tile { fill:#343D61 }
+    .button{font-weight:600;letter-spacing:-.3px}.title{font-size:30px;font-weight:600;letter-spacing:-1px}
+    .time{font-size:60px;font-weight:600;letter-spacing:-2.7px}.caption{fill:#C1CBF0}.task{font-size:18px;font-weight:600;letter-spacing:-.35px}
+  </style>
+  <defs>
+    <g id="bars">
+      <path d="M296 26l12 -12v12z M313 17q8 -6 16 0l-8 9Z" />
+      <rect x="334" y="15" width="20" height="10" rx="3" stroke="currentColor" fill="none" stroke-width="1.2"/>
+      <rect x="335.7" y="16.7" width="15" height="6.6" rx="1.4"/>
+      <path d="M355.5 18q3 2 0 4Z"/>
+    </g>
+    <g id="phone">
+      <rect width="390" height="820" rx="42" fill="#1E243D"/>
+      <use href="#bars"/>
+      <rect x="135" y="805" width="120" height="4" rx="2"/>
+    </g>
+    <g id="more"><circle cx="-7" r="1.9"/><circle r="1.9"/><circle cx="7" r="1.9"/></g>
+    <path class="drawing" id="plus" d="M-9 0H9M0 -9V9"/>
+    <path class="drawing" id="x" d="M-7 -7L7 7M-7 7L7 -7"/>
+    <path class="drawing" id="check" d="M-8 0L-3 5L8 -6"/>
+    <path class="drawing" id="down" d="M-5 -2L0 3L5 -2"/>
+    <path class="drawing" id="next" d="M-3 -5L2 0L-3 5"/>
+    <path class="drawing" id="back" d="M9 0H-9L-2 -7M-9 0L-2 7"/>
+    <path class="drawing" id="bell" d="M-8 6L-6 2V-2a6 6 0 0 1 12 0V2L8 6ZM-2 9a2.5 2.5 0 0 0 4 0M0 -8V-10"/>
+    <g id="clock" class="drawing"><circle r="9"/><path d="M0 -5V0L4 2"/></g>
+    <g id="cal" class="drawing"><rect x="-9" y="-7" width="18" height="16" rx="3"/><path d="M-4 -9V-5M4 -9V-5M-9 -2H9M-4 3H-2"/></g>
+    <path class="drawing" id="repeat" d="M-8 -1v-1a4 4 0 0 1 4 -4H7L4 -9M7 -6L4 -3M8 1v1a4 4 0 0 1 -4 4H-7L-4 9M-7 6L-4 3"/>
+    <g id="alarm" class="drawing"><circle cy="1" r="8"/><path d="M0 -3V1L3 3M-10 -6L-6 -10M10 -6L6 -10M-5 8L-7 10M5 8L7 10"/></g>
+    <g id="dial">
+      <circle cx="0" cy="0" r="100" fill="#252D4B"/><circle cx="0" cy="0" r="76" fill="#2F385B"/>
+      <path d="M-25.623 -95.627A99 99 0 1 1 0 99" stroke="#8599D7" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <g stroke-linecap="round">
+      <path transform="rotate(0)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(6)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(12)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(18)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(24)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(30)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(36)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(42)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(48)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(54)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(60)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(66)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(72)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(78)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(84)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(90)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(96)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(102)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(108)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(114)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(120)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(126)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(132)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(138)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(144)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(150)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(156)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(162)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(168)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(174)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(180)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(186)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(192)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(198)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(204)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(210)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(216)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(222)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(228)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(234)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(240)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(246)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(252)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(258)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(264)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(270)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(276)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(282)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(288)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(294)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(300)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(306)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(312)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(318)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(324)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(330)" d="M0 -88V-76" stroke="#B6C5F4" stroke-width="3.5"/>
+      <path transform="rotate(336)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(342)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(348)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path transform="rotate(354)" d="M0 -88V-84" stroke="#7B86AC" stroke-width="1.6"/>
+      <path d="M0 0V-49" transform="rotate(-15)" stroke="#EFF2FF" stroke-width="7"/>
+      <path d="M0 0V68" stroke="#BACBFF" stroke-width="4.5"/>
+      <circle cx="0" cy="0" r="8" fill="#EFF2FF"/><circle cx="0" cy="0" r="3.8" fill="#536797"/>
+      </g></g>
+  </defs>
+  <rect width="1720" height="980" fill="#171B30"/>
+  <g color="#F4F5FF" fill="#F4F5FF">
+  <g transform="translate(44 96)">
+    <text class="board" x="6" y="-28">ГЛАВНЫЙ ЭКРАН</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">09:41</text>
+    <text x="23" y="83" class="title" style="">Напоминания</text>
+    <rect x="322" y="50" width="46" height="46" rx="16" fill="#2A314F"/>
+    <use href="#bell" transform="translate(345 73) scale(1.07)" color="#B6C5F4" fill="#B6C5F4"/>
+    <rect x="22" y="116" width="346" height="48" rx="17" fill="#272D48"/>
+    <rect x="26" y="120" width="169" height="40" rx="14" fill="#425074"/>
+    <text x="110" y="146" class="center strong" style="font-size:15px">В плане · 4</text>
+    <text x="282" y="146" class="center muted" style="font-size:15px">Готово · 2</text>
+    <rect x="22" y="182" width="346" height="216" rx="25" fill="#343D61"/>
+    <text x="44" y="219" class="caption" style="">СЕГОДНЯ</text>
+    <use href="#more" transform="translate(335 214) scale(1)" color="#B6C5F4" fill="#B6C5F4"/>
+    <text x="40" y="284" class="time" style="">11:30</text>
+    <text x="43" y="317" class="task" style="font-size:20px">Забрать заказ</text>
+    <use href="#dial" transform="translate(284 303) scale(0.65)" color="#F4F5FF" fill="#F4F5FF"/>
+    <rect x="43" y="339" width="124" height="42" rx="14" fill="#B6C5F4"/><text x="119" y="366" class="center button" style="fill:#1E243D">Готово</text><use href="#check" transform="translate(71 360) scale(1)" color="#1E243D" fill="#1E243D"/>
+    <rect x="22" y="411" width="346" height="82" rx="20" fill="#2A314F"/><text x="43" y="448" class="strong" style="font-size:21px;letter-spacing:-.7px;fill:#B6C5F4">17:00</text><text x="43" y="469" class="small" style="font-size:12px">Сегодня</text><text x="126" y="458" class="strong" style="font-size:16px;letter-spacing:-.35px">Полить цветы</text><use href="#more" transform="translate(337 452) scale(1)" color="#B2BAD6" fill="#B2BAD6"/>
+    <rect x="22" y="505" width="346" height="82" rx="20" fill="#2A314F"/><text x="43" y="542" class="strong" style="font-size:21px;letter-spacing:-.7px;fill:#B6C5F4">20:30</text><text x="43" y="563" class="small" style="font-size:12px">Сегодня</text><text x="126" y="542" class="strong" style="font-size:16px;letter-spacing:-.35px">Вечерняя прогулка</text><text x="126" y="563" class="small" style="font-size:13px">Каждый день</text><use href="#more" transform="translate(337 546) scale(1)" color="#B2BAD6" fill="#B2BAD6"/>
+    <rect x="22" y="599" width="346" height="82" rx="20" fill="#2A314F"/><text x="43" y="636" class="strong" style="font-size:21px;letter-spacing:-.7px;fill:#B6C5F4">10:00</text><text x="43" y="657" class="small" style="font-size:12px">Завтра</text><text x="126" y="646" class="strong" style="font-size:16px;letter-spacing:-.35px">Позвонить маме</text><use href="#more" transform="translate(337 640) scale(1)" color="#B2BAD6" fill="#B2BAD6"/>
+    <rect x="22" y="722" width="346" height="60" rx="19" fill="#B6C5F4"/><text x="209" y="758" class="center button" style="fill:#1E243D">Новое напоминание</text><use href="#plus" transform="translate(104 752) scale(1)" color="#1E243D" fill="#1E243D"/>
+  </g>
+  <g transform="translate(458 96)">
+    <text class="board" x="6" y="-28">РЕДАКТОР</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">09:41</text>
+    <rect x="22" y="50" width="46" height="46" rx="16" fill="#2A314F"/>
+    <use href="#back" transform="translate(45 73) scale(1)" color="#B6C5F4" fill="#B6C5F4"/>
+    <text x="83" y="80" class="task" style="font-size:21px">Новое напоминание</text>
+    <rect x="22" y="135" width="346" height="93" rx="22" fill="#2A314F"/>
+    <text x="44" y="166" class="small" style="">О чём напомнить?</text>
+    <text x="44" y="202" class="task" style="font-size:22px">Забрать заказ</text>
+    <rect x="22" y="246" width="346" height="157" rx="24" fill="#343D61"/>
+    <text x="44" y="289" class="caption" style="">ВРЕМЯ</text>
+    <text x="39" y="363" class="time" style="">11:30</text>
+    <use href="#dial" transform="translate(283 324) scale(0.61)" color="#F4F5FF" fill="#F4F5FF"/>
+    <rect x="22" y="416" width="108" height="46" rx="16" fill="#2A314F"/><text x="76" y="445" class="center" style="font-size:15px;font-weight:500;fill:#B6C5F4">+10 мин</text>
+    <rect x="141" y="416" width="108" height="46" rx="16" fill="#2A314F"/><text x="195" y="445" class="center" style="font-size:15px;font-weight:500;fill:#B6C5F4">+30 мин</text>
+    <rect x="260" y="416" width="108" height="46" rx="16" fill="#2A314F"/><text x="314" y="445" class="center" style="font-size:15px;font-weight:500;fill:#B6C5F4">+1 час</text>
+    <rect x="22" y="485" width="346" height="155" rx="22" fill="#2A314F"/>
+    <use href="#cal" transform="translate(52 523) scale(1)" color="#B6C5F4" fill="#B6C5F4"/>
+    <text x="79" y="529" class="muted" style="font-size:16px">Дата</text>
+    <text x="317" y="529" class="end strong" style="font-size:15px">Сегодня, 19 декабря</text>
+    <use href="#next" transform="translate(342 524) scale(1)" color="#B2BAD6" fill="#B2BAD6"/>
+    <path d="M44 562H346" class="line"/>
+    <use href="#repeat" transform="translate(52 599) scale(1)" color="#B6C5F4" fill="#B6C5F4"/>
+    <text x="79" y="605" class="muted" style="font-size:16px">Повтор</text>
+    <text x="317" y="605" class="end strong" style="font-size:15px">Один раз</text>
+    <use href="#down" transform="translate(342 600) scale(1)" color="#B2BAD6" fill="#B2BAD6"/>
+    <rect x="22" y="722" width="346" height="60" rx="19" fill="#B6C5F4"/><text x="209" y="758" class="center button" style="fill:#1E243D">Сохранить</text><use href="#check" transform="translate(145 752) scale(1)" color="#1E243D" fill="#1E243D"/>
+  </g>
+  <g transform="translate(872 96)">
+    <text class="board" x="6" y="-28">СИГНАЛ</text>
+    <use href="#phone"/>
+    <text class="status" x="29" y="25">11:30</text>
+    <text x="195" y="94" class="center caption" style="">НАПОМИНАНИЕ</text>
+    <use href="#dial" transform="translate(195 267) scale(1.36)" color="#F4F5FF" fill="#F4F5FF"/>
+    <text x="193" y="494" class="center time" style="font-size:78px;letter-spacing:-3.9px">11:30</text>
+    <text x="195" y="547" class="center title" style="">Забрать заказ</text>
+    <text x="195" y="582" class="center small" style="">Суббота, 19 декабря</text>
+    <rect x="22" y="645" width="346" height="63" rx="20" fill="#B6C5F4"/><text x="209" y="682.5" class="center button" style="fill:#1E243D">Готово</text><use href="#check" transform="translate(161 676.5) scale(1)" color="#1E243D" fill="#1E243D"/>
+    <rect x="22" y="721" width="346" height="60" rx="20" fill="#343D61"/><text x="209" y="757" class="center button" style="fill:#F4F5FF">Отложить на 10 минут</text><use href="#clock" transform="translate(96 751) scale(1)" color="#F4F5FF" fill="#F4F5FF"/>
+  </g>
+  <g transform="translate(1286 96)">
+    <text class="board" x="6" y="-28">ВИДЖЕТ   /   4 × 2</text>
+
+    <rect x="0" y="0" width="390" height="230" rx="26" fill="#2A314F"/>
+    <text x="24" y="38" class="caption" style="">БЛИЖАЙШЕЕ</text>
+    <rect x="328" y="17" width="44" height="44" rx="15" fill="#343D61"/>
+    <use href="#plus" transform="translate(350 39) scale(1)" color="#B6C5F4" fill="#B6C5F4"/>
+    <text x="22" y="103" class="time" style="font-size:57px;letter-spacing:-2.5px">11:30</text>
+    <text x="25" y="139" class="task" style="font-size:20px">Забрать заказ</text>
+    <use href="#dial" transform="translate(263 88) scale(0.55)" color="#F4F5FF" fill="#F4F5FF"/>
+    <rect x="22" y="162" width="165" height="48" rx="16" fill="#B6C5F4"/><text x="118.5" y="192" class="center button" style="fill:#1E243D">Готово</text><use href="#check" transform="translate(70.5 186) scale(1)" color="#1E243D" fill="#1E243D"/>
+    <rect x="198" y="162" width="170" height="48" rx="16" fill="#343D61"/><text x="297" y="192" class="center button" style="fill:#F4F5FF">+10 мин</text><use href="#clock" transform="translate(244 186) scale(1)" color="#F4F5FF" fill="#F4F5FF"/>
+    <path d="M5 659H385" stroke="#B6C5F4" opacity=".28"/><text x="5" y="700" class="caption" style="fill:#B6C5F4">02  /  REMINDER</text><text x="1" y="800" class="" style="fill:#B6C5F4;font-size:88px;font-weight:600;letter-spacing:-4px;">Dusk</text>
+  </g>
+  </g>
+</svg>

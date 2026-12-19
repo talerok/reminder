@@ -1,0 +1,17 @@
+<resources>
+    <string name="add">Добавить напоминание</string>
+    <string name="snooze">+10 мин</string>
+    <string name="next">Ближайшее</string>
+    <string name="now">Сейчас</string>
+    <string name="empty">Пока нет напоминаний</string>
+    <string name="empty_prompt">Нажмите +, чтобы добавить</string>
+    <color name="mist">#D2E5D9</color>
+    <color name="sage">#396A59</color>
+    <string name="widget_done">✓  Готово</string>
+    <string name="widget_date">Ближайшее · %1$s</string>
+    <string name="plus">+</string>
+    <color name="ink">#1B372E</color>
+    <string name="unavailable">Не удалось обновить</string>
+    <string name="private_title">Напоминание</string>
+    <string name="missed">Пропущено</string>
+</resources>

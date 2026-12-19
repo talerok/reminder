@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Reminder</string>
+    <string name="widget_name">Ближайшее напоминание</string>
+    <string name="widget_description">Ближайший сигнал, добавление, перенос и завершение напоминаний</string>
+    <style name="Theme.Reminder" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F8F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+</resources>

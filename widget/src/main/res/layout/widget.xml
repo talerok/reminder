@@ -1,0 +1,46 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@drawable/widget_card"
+    android:clipChildren="true">
+    <ImageView android:layout_width="155dp" android:layout_height="122dp"
+        android:layout_gravity="bottom|end" android:scaleType="fitEnd"
+        android:id="@+id/hills" android:importantForAccessibility="no"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingVertical="8dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:paddingEnd="64dp" android:paddingStart="0dp">
+            <TextView android:id="@+id/heading" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="@string/next" android:layout_marginTop="6dp"
+                android:textSize="11sp" android:letterSpacing="0.08" android:textAllCaps="true"
+                android:fontFamily="sans-serif-medium" android:includeFontPadding="false"
+                android:textColor="@color/sage" android:maxLines="1"/>
+            <TextView android:id="@+id/time" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="@string/empty"
+                android:layout_below="@id/heading" android:layout_above="@+id/title"
+                android:gravity="bottom" android:paddingBottom="6dp" android:autoSizeTextType="uniform"
+                android:autoSizeMinTextSize="15sp" android:autoSizeMaxTextSize="50sp"
+                android:textColor="@color/ink" android:includeFontPadding="false"
+                android:maxLines="1" android:ellipsize="end" android:textStyle="bold"/>
+            <TextView android:id="@id/title" android:layout_alignParentBottom="true" android:layout_marginBottom="6dp" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="@string/empty_prompt"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/ink"
+                android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"/>
+        </RelativeLayout>
+        <LinearLayout android:id="@+id/actions" android:layout_width="match_parent"
+            android:layout_height="48dp" android:paddingTop="6dp">
+            <TextView android:id="@+id/done" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="match_parent" android:background="@drawable/pill"
+                android:text="@string/widget_done" android:gravity="center" android:textColor="@android:color/white"
+                android:textSize="15sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/snooze" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="match_parent" android:layout_marginStart="8dp"
+                android:background="@drawable/pill_soft" android:text="@string/snooze"
+                android:textSize="15sp" android:textColor="@color/ink" android:gravity="center"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/add" android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_gravity="top|end" android:layout_marginTop="10dp" android:layout_marginEnd="14dp"
+        android:background="@drawable/pill" android:text="@string/plus" android:textColor="@android:color/white"
+        android:gravity="center" android:textSize="29sp" android:contentDescription="@string/add"/>
+</FrameLayout>
